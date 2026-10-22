@@ -7,7 +7,7 @@
 ㅤㅤㅤ
  <div align="center">
 
-<img src="https://files.catbox.moe/z4dp8b.png" align="left" width="315px">
+<img src="https://64.media.tumblr.com/8a10180153ffb59587e2818180ddfb35/55f0dd0d8f69cecb-a4/s500x750/b2c09b4175f52ba11a97a45ec82424eadae9c5f9.pnj" align="left" width="315px">
 ㅤㅤㅤ
 ㅤㅤㅤ
 ㅤㅤ
@@ -31,7 +31,7 @@
 <p align="center">
 
 
-<img src="https://files.catbox.moe/hhz2zh.png" align="left" width="315px">
+<img src="https://64.media.tumblr.com/cd13baed3e339c93e633610d07078243/55f0dd0d8f69cecb-49/s1280x1920/04bcf5a71842713add0de4dddcd2c9acfc5a9618.pnj" align="left" width="315px">
 
 ㅤ
 
@@ -51,7 +51,7 @@
  ㅤㅤ
  
 <details closed>
-  <summary>  ${{\color{#f9f0b1} Me}}$</summary>
+  <summary>  Me</summary>
   
 <img src="https://64.media.tumblr.com/09bceaca800953efb197a285e5a0515e/34aa15f0a4a740ea-62/s500x750/2ca2d5aff761a32d4ce90600191ee16c8555999c.pnj" align="right" width="100px"> 
 <img src="https://64.media.tumblr.com/c2c4dee0c01056c06de6c449ecc16586/ca53f3881d319fc8-d2/s100x200/1ab6cb97e846b8b2a64fc3f0fec46ed363adb257.gifv" align="right" width="100px"> 
