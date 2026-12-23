@@ -37,7 +37,7 @@
 
 ***Tabi***  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎  ‎‎ <sub> *or Echo*
 
-<sub> any pronouns , 6teen ('09)  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎  ‎ ‎‎ ‎ ‎  ‎ ‎ ‎ ‎  ‎ ‎‎ ‎ c+h and w2i encouraged
+<sub> any pronouns , 7teen ('09)  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎  ‎ ‎‎ ‎ ‎  ‎ ‎ ‎ ‎  ‎ ‎‎ ‎ c+h and w2i encouraged
 ㅤㅤ
 ㅤㅤ
 ㅤㅤㅤ
